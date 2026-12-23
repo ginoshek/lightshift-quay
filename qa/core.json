@@ -1,0 +1,153 @@
+{
+  "normal": {
+    "win": true,
+    "ticks": 1536,
+    "seconds": 12.8,
+    "deaths": 0,
+    "foot": [
+      47.737184529030706,
+      1.55
+    ],
+    "checkpoint": 5,
+    "contacts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "jumps": 11,
+    "switches": [
+      443,
+      1028,
+      1154,
+      1281
+    ],
+    "lights": [
+      {
+        "light": 1,
+        "tick": 223
+      },
+      {
+        "light": 2,
+        "tick": 762
+      },
+      {
+        "light": 3,
+        "tick": 1200
+      }
+    ],
+    "carryMeters": 0.4825,
+    "minimumGap": 0.525
+  },
+  "backtrack": {
+    "win": true,
+    "ticks": 4178,
+    "seconds": 34.81666666666667,
+    "deaths": 0,
+    "foot": [
+      47.72545582630562,
+      1.55
+    ],
+    "checkpoint": 5,
+    "contacts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "jumps": 29,
+    "switches": [
+      432,
+      1017,
+      1143,
+      1270,
+      1824,
+      1948,
+      2262,
+      2665,
+      3087,
+      3672,
+      3798,
+      3925
+    ],
+    "lights": [
+      {
+        "light": 2,
+        "tick": 753
+      },
+      {
+        "light": 3,
+        "tick": 1189
+      },
+      {
+        "light": 1,
+        "tick": 2871
+      }
+    ],
+    "carryMeters": 1.2124,
+    "minimumGap": 0.525,
+    "lockedAtDoor": true
+  },
+  "timing": {
+    "peakMeters": 2.1239999999999957,
+    "sameHeightTouchdownTick": 109,
+    "runSpeed": 5.2,
+    "lateJumpAcceptedThrough": 12,
+    "bufferedPressAcceptedThrough": 14,
+    "heldButtonsOnce": true
+  },
+  "recovery": [
+    {
+      "from": 2,
+      "to": 0,
+      "kept": 1,
+      "delayTicks": 79
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "kept": 2,
+      "delayTicks": 88
+    }
+  ],
+  "ferrySweep": {
+    "startDelays": 480,
+    "exactLengthWins": 37,
+    "maxExtraDoorTicks": 28
+  },
+  "verified": true
+}
